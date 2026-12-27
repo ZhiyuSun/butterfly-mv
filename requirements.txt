@@ -1,0 +1,5 @@
+cairocffi>=1.6
+numpy
+opencv-python-headless
+Pillow        # covers only
+librosa       # tools/grid.py and tools/bars.py only

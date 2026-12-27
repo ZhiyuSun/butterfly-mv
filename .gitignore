@@ -1,0 +1,12 @@
+build/
+fonts/
+__pycache__/
+*.pyc
+
+# media stays out of the repository
+*.mp3
+*.wav
+*.lrc
+*.mp4
+/*.png
+style_frames/*.png
